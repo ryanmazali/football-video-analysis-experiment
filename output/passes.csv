@@ -1,0 +1,7 @@
+from_player,from_team,to_player,to_team,time_sec,frame,event_type
+21,time2,17,time2,2.335749322493225,68,passe
+17,time2,31,time1,4.190609078590786,122,perda/roubo
+31,time1,26,time1,4.39670460704607,128,passe
+26,time1,16,time2,4.9462926829268286,144,perda/roubo
+16,time2,42,time2,5.770674796747967,168,passe
+42,time2,21,time2,7.213343495934959,210,passe
